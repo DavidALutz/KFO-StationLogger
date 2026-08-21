@@ -14,7 +14,7 @@
 // ==================================================
 
 const char STATION_ID[] = "KFO_MEADOW";
-const char FIRMWARE_VERSION[] = "1.1.0";
+const char FIRMWARE_VERSION[] = "1.2.0";
 const char BOARD_VERSION[] = "Mayfly v0.5b";
 
 // ==================================================
@@ -49,7 +49,7 @@ const char T21_30_ADDRESS = 'M';
 const char DATA_FILE[] = "data.csv";
 const char STARTUP_FILE[] = "startup.txt";
 
-const uint8_t LOG_INTERVAL_MINUTES = 2;
+const uint8_t LOG_INTERVAL_MINUTES = 10;
 const uint8_t MAX_READ_ATTEMPTS = 2;
 
 // ==================================================
@@ -839,8 +839,8 @@ void loop()
     The logger records only when the minute is evenly
     divisible by LOG_INTERVAL_MINUTES.
 
-    With an interval of 2:
-    00, 02, 04, 06, etc.
+    With an interval of 10:
+    10, 20, 30, 40, etc.
   */
 
   if (
