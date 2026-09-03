@@ -1,0 +1,98 @@
+
+--------------------------------
+Station: KFO_MEADOW
+Firmware: 1.1.0
+Board: Mayfly v0.5b
+Logging interval: 2 minutes
+Boot time: 2026-08-04 16:49:49
+Installed sensor map:
+ATMOS-14 [B]: OK
+PAR [P]: OK
+TEROS-12 15 cm [g]: OK
+TEROS-21 15 cm [0]: OK
+TEROS-12 30 cm [j]: OK
+TEROS-21 30 cm [M]: OK
+
+--------------------------------
+Station: KFO_MEADOW
+Firmware: 1.1.0
+Board: Mayfly v0.5b
+Logging interval: 2 minutes
+Boot time: 2026-08-05 15:11:04
+Installed sensor map:
+ATMOS-14 [B]: OK
+PAR [P]: OK
+TEROS-12 15 cm [g]: OK
+TEROS-21 15 cm [0]: OK
+TEROS-12 30 cm [j]: OK
+TEROS-21 30 cm [M]: OK
+
+--------------------------------
+Station: KFO_MEADOW
+Firmware: 1.1.0
+Board: Mayfly v0.5b
+Logging interval: 2 minutes
+Boot time: 2026-08-21 11:03:14
+Installed sensor map:
+ATMOS-14 [B]: NO RESPONSE
+PAR [P]: NO RESPONSE
+TEROS-12 15 cm [g]: NO RESPONSE
+TEROS-21 15 cm [0]: NO RESPONSE
+TEROS-12 30 cm [j]: NO RESPONSE
+TEROS-21 30 cm [M]: NO RESPONSE
+
+--------------------------------
+Station: KFO_MEADOW
+Firmware: 1.2.0
+Board: Mayfly v0.5b
+Logging interval: 10 minutes
+Boot time: 2026-08-21 11:04:20
+Installed sensor map:
+ATMOS-14 [B]: NO RESPONSE
+PAR [P]: NO RESPONSE
+TEROS-12 15 cm [g]: NO RESPONSE
+TEROS-21 15 cm [0]: NO RESPONSE
+TEROS-12 30 cm [j]: NO RESPONSE
+TEROS-21 30 cm [M]: NO RESPONSE
+
+--------------------------------
+Station: KFO_MEADOW
+Firmware: 1.2.0
+Board: Mayfly v0.5b
+Logging interval: 10 minutes
+Boot time: 2026-08-21 11:04:34
+Installed sensor map:
+ATMOS-14 [B]: NO RESPONSE
+PAR [P]: NO RESPONSE
+TEROS-12 15 cm [g]: NO RESPONSE
+TEROS-21 15 cm [0]: NO RESPONSE
+TEROS-12 30 cm [j]: NO RESPONSE
+TEROS-21 30 cm [M]: NO RESPONSE
+
+--------------------------------
+Station: KFO_MEADOW
+Firmware: 1.2.0
+Board: Mayfly v0.5b
+Logging interval: 10 minutes
+Boot time: 2026-08-21 13:31:07
+Installed sensor map:
+ATMOS-14 [B]: OK
+PAR [P]: OK
+TEROS-12 15 cm [g]: OK
+TEROS-21 15 cm [0]: OK
+TEROS-12 30 cm [j]: OK
+TEROS-21 30 cm [M]: OK
+
+--------------------------------
+Station: KFO_MEADOW
+Firmware: 1.2.0
+Board: Mayfly v0.5b
+Logging interval: 10 minutes
+Boot time: 2026-08-21 15:21:51
+Installed sensor map:
+ATMOS-14 [B]: OK
+PAR [P]: OK
+TEROS-12 15 cm [g]: OK
+TEROS-21 15 cm [0]: OK
+TEROS-12 30 cm [j]: OK
+TEROS-21 30 cm [M]: OK

@@ -1,0 +1,84 @@
+
+--------------------------------
+Station: KFO_CONIF
+Firmware: 1.1.0
+Board: Mayfly v0.5b
+Logging interval: 2 minutes
+Boot time: 2026-08-19 17:55:00
+Installed sensor map:
+ATMOS-14 [T]: OK
+PAR [0]: OK
+TEROS-12 15 cm [v]: OK
+TEROS-21 15 cm [m]: OK
+TEROS-12 30 cm [V]: OK
+TEROS-21 30 cm [D]: OK
+
+--------------------------------
+Station: KFO_CONIF
+Firmware: 1.1.0
+Board: Mayfly v0.5b
+Logging interval: 2 minutes
+Boot time: 2026-08-20 17:09:41
+Installed sensor map:
+ATMOS-14 [T]: OK
+PAR [0]: OK
+TEROS-12 15 cm [v]: OK
+TEROS-21 15 cm [m]: OK
+TEROS-12 30 cm [V]: OK
+TEROS-21 30 cm [D]: OK
+
+--------------------------------
+Station: KFO_CONIF
+Firmware: 1.1.0
+Board: Mayfly v0.5b
+Logging interval: 2 minutes
+Boot time: 2026-08-21 11:08:04
+Installed sensor map:
+ATMOS-14 [T]: NO RESPONSE
+PAR [0]: NO RESPONSE
+TEROS-12 15 cm [v]: NO RESPONSE
+TEROS-21 15 cm [m]: NO RESPONSE
+TEROS-12 30 cm [V]: NO RESPONSE
+TEROS-21 30 cm [D]: NO RESPONSE
+
+--------------------------------
+Station: KFO_CONIF
+Firmware: 1.2.0
+Board: Mayfly v0.5b
+Logging interval: 10 minutes
+Boot time: 2026-08-21 11:09:17
+Installed sensor map:
+ATMOS-14 [T]: NO RESPONSE
+PAR [0]: NO RESPONSE
+TEROS-12 15 cm [v]: NO RESPONSE
+TEROS-21 15 cm [m]: NO RESPONSE
+TEROS-12 30 cm [V]: NO RESPONSE
+TEROS-21 30 cm [D]: NO RESPONSE
+
+--------------------------------
+Station: KFO_CONIF
+Firmware: 1.2.0
+Board: Mayfly v0.5b
+Logging interval: 10 minutes
+Boot time: 2000-01-01 00:00:02
+Installed sensor map:
+ATMOS-14 [T]: OK
+PAR [0]: OK
+TEROS-12 15 cm [v]: OK
+TEROS-21 15 cm [m]: OK
+TEROS-12 30 cm [V]: OK
+TEROS-21 30 cm [D]: OK
+
+--------------------------------
+Station: KFO_CONIF
+Firmware: 1.2.0
+Board: Mayfly v0.5b
+Logging interval: 10 minutes
+Boot time: 2000-01-01 01:34:04
+Installed sensor map:
+ATMOS-14 [T]: OK
+PAR [0]: OK
+TEROS-12 15 cm [v]: OK
+TEROS-21 15 cm [m]: OK
+TEROS-12 30 cm [V]: OK
+TEROS-21 30 cm [D]: OK
